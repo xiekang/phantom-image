@@ -31,8 +31,6 @@ function example(p) {
 }
 ```
 
-
-
 **EXAMPLES**
 
 - Inlime mode
@@ -42,3 +40,17 @@ function example(p) {
 - block mode
 
 ![block mode image](./example_block_mode.jpg)
+
+**INSTALL**
+
+step 1
+
+Package Control: Add Repository
+
+url: https://github.com/xiekang/phantom-image
+
+step 2
+
+Package Control: Install Package
+
+name: phantom-image
